@@ -6,7 +6,7 @@ More fighters, revised movesets, new voices, music and menus for Urban Reign. A 
 
 ## Download
 
-**[Download 0.6 — all-in-one package, 2.95 GB](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0)**
+**[Download 0.6 — all-in-one package, 2.95 GB](https://drive.google.com/file/d/18MdpvXQmmKjhwUYZwWtfsjHJX0kQ5f3j/view?usp=sharing)**
 
 **[Mod Manager + Editor 0.6 — GitHub release](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0)** — build the tested release from your own Urban Reign (USA) ISO and choose your packs.
 

@@ -1,6 +1,6 @@
 # Urban Reign Redux 0.6 — December 19, 2026
 
-[Download 0.6 (2.95 GB)](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0) · [Release page](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0)
+[Download 0.6 (2.95 GB)](https://drive.google.com/file/d/18MdpvXQmmKjhwUYZwWtfsjHJX0kQ5f3j/view?usp=sharing) · [Release page](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0)
 
 Everything that changed since 0.5. The short version:
 - Seven new fighters from Beat Down, God Hand and Def Jam: Fight for NY.
