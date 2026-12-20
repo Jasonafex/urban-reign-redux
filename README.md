@@ -12,11 +12,11 @@ More fighters, revised movesets, new voices, music and menus for Urban Reign. A 
 
 [Full patch notes and checksums](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0) · [Project website](https://jasonafex.github.io/urban-reign-redux/) · [Report an issue](https://github.com/Jasonafex/urban-reign-redux/issues)
 
-Released December 19, 2026. The Google Drive download is available to anyone with the link; no sign-in is required.
+Released December 20, 2026. The Google Drive download is available to anyone with the link; no sign-in is required.
 
 The all-in-one ZIP includes the ready-made 0.6 disc, HD textures in PCSX2's folder layout, the Extra Memory game setting, START HERE.txt, patch notes and checksums. Supply your own PCSX2 installation and PS2 BIOS.
 
-The portable Mod Manager includes the base pack and both HD texture sets. Unzip it, open **Urban Reign Redux Launcher.exe**, select your own Urban Reign (USA) ISO and PCSX2 folder, choose the packs and press **Build modded disc**. With no extra fighter packs, the checked result is byte-identical to the tested 0.6 release (PCSX2 CRC **E01AB561**). The launcher also installs the HD textures and Extra Memory setting.
+The portable Mod Manager includes the base pack and both HD texture sets. Unzip it, open **Urban Reign Redux Launcher.exe**, select your own Urban Reign (USA) ISO and PCSX2 folder, choose the packs and press **Build modded disc**. With no extra fighter packs, the checked result is byte-identical to the tested 0.6 release (PCSX2 CRC **DB0441E9**). The launcher also installs the HD textures and Extra Memory setting.
 
 The optional portable Editor starts with **Urban Reign Redux Editor.exe**. It includes the move viewer: click the disc button, open your 0.6 ISO, and pick a fighter and a move. The earlier Auto-Installer is a separate legacy release.
 

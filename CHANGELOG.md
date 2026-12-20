@@ -1,4 +1,4 @@
-# Urban Reign Redux 0.6 — December 19, 2026
+# Urban Reign Redux 0.6 — December 20, 2026
 
 [Download 0.6 (2.95 GB)](https://drive.google.com/file/d/18MdpvXQmmKjhwUYZwWtfsjHJX0kQ5f3j/view?usp=sharing) · [Release page](https://github.com/Jasonafex/urban-reign-redux/releases/tag/v0.6.0)
 
@@ -196,14 +196,11 @@ Chapter 4, Mission 01 is a full Tekken Force-style mission: fight through the La
 ## Known issues
 - Yoshimitsu's feet slide in his idle stance.
 - Yoshimitsu's fighter-select model can show glitched textures after Renamon has been picked.
-- Renamon's tail is still stiff and can pull away from her body in some poses.
 - Nina's ponytail and crown hair have hard edges.
 - Baek's elbows and wrists still bend poorly in some moves. Without HD textures, a small dark notch stays next to his chest emblem.
 - Some throws let a large victim dip into the floor for a moment.
 - The Devil Within: an enemy's shadow stays visible while they blink out.
-- The Devil Within: one corner crate in the second room can be solid but invisible until another crate is broken.
 - The Devil Within: the laser beam is sometimes not drawn when you walk up to it early, and the camera can lose the fight against the north wall.
-- The Devil Within: the last room can send four enemies at you at once, on Easy too.
 - Pirate's Cove: the floor texture can occasionally turn black.
 - Poolside: the dancing spectators from Tekken 5 aren't in yet.
 - Playroom: a thin dark line can show along the edge of the carpet.
